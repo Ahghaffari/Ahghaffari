@@ -8,5 +8,5 @@
 [![Github](https://img.shields.io/github/followers/ahghaffari?label=Follow&style=social)](https://github.com/Ahghaffari)
 
 - 🌐 Personal website: **[ahghaffari.github.io](https://ahghaffari.github.io)**
-- 💻 I am currently a Doctoral Researcher at the University of Oulu [CAC](https://ubicomp.oulu.fi/), focusing on AI development — mostly on GNNs and Spatio-Temporal GNNs.
+- 💻 I am currently a Doctoral Researcher at the University of Oulu [CAC](https://ubicomp.oulu.fi/).
 - 📫 How to reach me: amirhossein.ghaffari@oulu.fi
